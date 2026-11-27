@@ -1,6 +1,6 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #d7c9b6;
+    background-color: #567C8D;
     margin: 0;
     padding: 0;
 }
@@ -19,7 +19,7 @@ header {
 .title {
     font-family: Arial, 'Times New Roman';
     text-align: center;
-    color: #B2967D;
+    color: #F5EFEB;
     padding: 0.5rem 0;
     margin-bottom: 0.3rem;
     flex: 1;
@@ -48,13 +48,13 @@ header {
 .navbar a {
     font-family: 'Times New Roman', Times;
     text-decoration: none;
-    color: #B2967D;
+    color: #2F4156;
     transition: color 0.3s ease;
 }
 
 
 .navbar a:hover {
-    color: #9e856f;
+    color: #fff;
 }
 
 .hamburger {
@@ -62,7 +62,7 @@ header {
     font-size: 2rem;
     background: none;
     border: none;
-    color: #B2967D;
+    color: #fff;
     cursor: pointer;
     padding: 0.3rem 0.8rem;
     line-height: 1;
@@ -118,7 +118,7 @@ header {
 
 
 .about h3 {
-    color: #B2967D;
+    color: #fff;
     font-family: Arial;
     font-size: 20px;
     margin-bottom: 1rem;
@@ -126,7 +126,7 @@ header {
 
 
 .about h4 {
-    color: #4A342A;
+    color: #fff;
     font-size: 14px;
     line-height: 1.6;
     font-weight: normal;
@@ -135,27 +135,27 @@ header {
 
 
 .button {
-    background-color: #B2967D;
+    background-color: #2F4156;
     color: white;
     padding: 7px 12px;
     font-size: 14px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    box-shadow: 0 4px 6px rgb(99, 82, 77);
+    box-shadow: 0 4px 6px rgb(25, 24, 34);
     transition: background 0.3s;
 }
 
 
 .button:hover {
-    background-color: #977f6a;
+    background-color: #2b2d3a;
     color: #f1f0f0;
 }
 
 
 .projects-title h2 {
     text-align: center;
-    color: #B2967D;
+    color: #2F4156;
     margin: 3rem 0 1.5rem;
 }
 
@@ -171,9 +171,9 @@ header {
 
 
 .card-project {
-    background: #B2967D;
+    background: #2F4156;
     border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(78, 60, 47, 0.6);
+    box-shadow: 0 8px 20px rgba(27, 27, 44, 0.6);
     width: 100%;
     aspect-ratio: 1 / 1;
     overflow: hidden;
@@ -207,7 +207,7 @@ header {
 
 .card-titulo {
     font-size: 1.2rem;
-    color: #7D5A44;
+    color: #1b2530;
     margin: 0.3rem 0;
 }
 
@@ -234,7 +234,7 @@ header {
 
 
 .tag {
-    background-color: #7d5a44;
+    background-color: #263444;
     color: #fff;
     padding: 0.25rem 0.6rem;
     border-radius: 20px;
@@ -252,7 +252,7 @@ header {
 
 .card-links button {
     border-radius: 6px;
-    background-color: #7d5a44;
+    background-color: #263444;
     color: white;
     border: none;
     padding: 0.5rem 1rem;
@@ -263,23 +263,23 @@ header {
 
 
 .card-links button:hover {
-    background-color: #644837;
+    background-color: #1a2430;
     color: #d8d8d8;
 }
 
 
 :root {
-    --ring-track: #bbae9f;
-    --accent: #835f55;
-    --text: #6b4d3a;
-    --label: #7d5a44;
+    --ring-track: #ffffff;
+    --accent: #2F4156;
+    --text: #253344;
+    --label: #1e2936;
 }
 
 
 .skills h2 {
     font-family: Arial, sans-serif;
     text-align: center;
-    color: #b2967D;
+    color: #2F4156;
 }
 
 
@@ -358,8 +358,8 @@ header {
 
 
 footer {
-    background-color: #b9ae9f;
-    color: rgb(63, 53, 38);
+    background-color: #C8D9E6;
+    color: rgb(38, 45, 63);
     padding: 20px;
     text-align: center;
     margin-top: 50px;
@@ -374,7 +374,7 @@ footer {
 
 .timeline-section h2 {
     text-align: center;
-    color: #B2967D;
+    color: #567C8D;
     margin: 3rem 0;
 }
 
@@ -385,7 +385,7 @@ footer {
   left: 18px;
   height: 100%;
   width: 4px;
-  background-color: #B2967D;
+  background-color: #2F4156;
   border-radius: 2px;
 }
 
@@ -401,21 +401,21 @@ footer {
   top: 5px;
   width: 20px;
   height: 20px;
-  background-color: #D7C9B6;
-  border: 4px solid #B2967D;
+  background-color: #C8D9E6;
+  border: 4px solid #C8D9E6;
   border-radius: 50%;
   z-index: 1;
 }
 
 .timeline-date {
   font-weight: bold;
-  color: #7D5A44;
+  color: #2F4156;
   font-size: 0.9rem;
   margin-bottom: 5px;
 }
 
 .timeline-content {
-  background-color: #c7bbab;
+  background-color: #c8D9E6;
   padding: 20px;
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(9, 53, 19, 0.08);
@@ -429,7 +429,7 @@ footer {
 
 .timeline-content h3 {
   margin-bottom: 8px;
-  color: #755a52;
+  color: #2F4156;
 }
 
 .timeline-content p {
