@@ -415,6 +415,13 @@ footer {
 
 @media ( max-width: 700px ) {
 
+    @media(max-width: 700px) {
+        .timeline::before {
+            left: 6px;
+            transform: none;
+        }
+    }
+
     html { 
         scroll-behavior: smooth; 
     }
