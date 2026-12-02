@@ -159,7 +159,6 @@ header {
     margin: 3rem 0 1.5rem;
 }
 
-
 .grade-projects {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 320px));
@@ -168,7 +167,6 @@ header {
     max-width: 1200px;
     margin: 0 auto 3rem;
 }
-
 
 .card-project {
     background: #2F4156;
@@ -182,19 +180,16 @@ header {
     flex-direction: column;
 }
 
-
 .card-project:hover {
     transform: translateY(-6px);
     box-shadow: 0 12px 24px rgba(0,0,0,0.4);
 }
-
 
 .card-image {
     width: 100%;
     height: 40%;
     object-fit: cover;
 }
-
 
 .card-conteúdo {
     padding: 1rem;
@@ -204,13 +199,11 @@ header {
     gap: 0.5rem;
 }
 
-
 .card-titulo {
     font-size: 1.2rem;
     color: #1b2530;
     margin: 0.3rem 0;
 }
-
 
 .card-descricao {
     font-size: 0.9rem;
@@ -224,14 +217,12 @@ header {
     margin: 0.2rem 0 0.5rem;
 }
 
-
 .techs {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
     margin-bottom: 0.5rem;
 }
-
 
 .tag {
     background-color: #263444;
@@ -242,13 +233,11 @@ header {
     font-weight: 500;
 }
 
-
 .card-links {
     display: flex;
     gap: 1rem;
     margin-top: auto;
 }
-
 
 .card-links button {
     border-radius: 6px;
@@ -261,12 +250,10 @@ header {
     transition: background 0.3s;
 }
 
-
 .card-links button:hover {
     background-color: #1a2430;
     color: #d8d8d8;
 }
-
 
 :root {
     --ring-track: #ffffff;
@@ -275,13 +262,11 @@ header {
     --label: #1e2936;
 }
 
-
 .skills h2 {
     font-family: Arial, sans-serif;
     text-align: center;
     color: #2F4156;
 }
-
 
 .skills-grid {
     display: grid;
@@ -291,7 +276,6 @@ header {
     margin: 0 auto;
 }
 
-
 .skill-item {
     display: flex;
     flex-direction: column;
@@ -299,13 +283,11 @@ header {
     gap: 14px;
 }
 
-
 .skill-ring {
     position: relative;
     width: 120px;
     height: 120px;
 }
-
 
 .skill-ring svg {
     width: 100%;
@@ -313,24 +295,20 @@ header {
     transform: rotate(-90deg);
 }
 
-
 .skill-ring circle {
     fill: none;
     stroke-width: 14;
 }
 
-
 .track {
     stroke: var(--ring-track);
 }
-
 
 .progress {
     stroke: var(--accent);
     stroke-linecap: round;
     transition: stroke-dashoffset 1s ease-out;
 }
-
 
 .skill-percent {
     position: absolute;
@@ -343,7 +321,6 @@ header {
     font-weight: 600;
 }
 
-
 .skill-label {
     color: var(--label);
     font-size: 12px;
@@ -351,11 +328,9 @@ header {
     text-transform: uppercase;
 }
 
-
 @media (max-width: 640px) {
     .skills-grid { grid-template-columns: repeat(2, 1fr); }
 }
-
 
 footer {
     background-color: #C8D9E6;

@@ -14,14 +14,15 @@
         </div>
 
         <nav class="navbar">
-            <ul>
+            <ul id="menu">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#projects">Projetos</a></li>
                 <li><a href="#contacts">Contato</a></li>
             </ul>
         </nav>
 
-        <button class="hamburger" id="hamburger">
+        <button class="hamburger" id="hamburger" type="button"
+                aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
             ☰
         </button>
 
@@ -197,7 +198,16 @@ const hamburgerBtn = document.getElementById('hamburger');
 const menuLista = document.querySelector('.navbar ul');
 
 hamburgerBtn.addEventListener('click', function() {
-  menuLista.classList.toggle('show');
+  const aberto = menuLista.classList.toggle('show');
+  hamburgerBtn.setAttribute('aria-expanded', aberto);
+});
+
+
+menuLista.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+    menuLista.classList.remove('show');
+    hamburgerBtn.setAttribute('aria-expanded', 'false');
+  });
 });
     </script>
 </body>
