@@ -89,7 +89,11 @@
     </section>
 
     <section class="skills">
-        <div id="github-skills"></div>
+         <div class="section-skills">
+        <h2>Skills</h2>
+    </div>
+    
+        <div class="skills-grid" id="github-skills"></div>
     </section>
 
     <section class="timeline-section" alt="timeline">
@@ -149,7 +153,7 @@
 
     <script>
 const hamburgerBtn = document.getElementById('hamburger');
-const menuLista = document.querySelector('#github-skills');
+const menuLista = document.querySelector('.navbar ul');
 
 hamburgerBtn.addEventListener('click', function() {
   const aberto = menuLista.classList.toggle('show');
