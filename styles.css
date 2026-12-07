@@ -262,70 +262,27 @@ header {
     --label: #1e2936;
 }
 
-.skills h2 {
-    font-family: Arial, sans-serif;
-    text-align: center;
-    color: #2F4156;
-}
-
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px 3px;
-    max-width: 900px;
-    margin: 0 auto;
-}
-
-.skill-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 14px;
-}
-
-.skill-ring {
-    position: relative;
-    width: 120px;
-    height: 120px;
-}
-
-.skill-ring svg {
-    width: 100%;
-    height: 100%;
-    transform: rotate(-90deg);
-}
-
-.skill-ring circle {
-    fill: none;
-    stroke-width: 14;
-}
-
-.track {
-    stroke: var(--ring-track);
-}
-
-.progress {
-    stroke: var(--accent);
-    stroke-linecap: round;
-    transition: stroke-dashoffset 1s ease-out;
-}
-
-.skill-percent {
-    position: absolute;
-    top: 0; left: 0; right: 0; bottom: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--text);
-    font-size: 22px;
-    font-weight: 600;
+.skill-row {
+  margin-bottom: 16px;
 }
 
 .skill-label {
-    color: var(--label);
-    font-size: 12px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.skill-bar {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.skill-bar > div {
+  height: 100%;
+  background: currentColor;
+  border-radius: inherit;
 }
 
 @media (max-width: 640px) {
